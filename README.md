@@ -1,6 +1,20 @@
+![IELTS Master — Native macOS, Web and AI-assisted learning](Docs/images/01-github-cover.png)
+
 # IELTS Master
 
 An IELTS Academic preparation platform with a native macOS application and a React web interface. It brings together practice for Reading, Listening, Writing and Speaking, learning resources, progress tracking and AI-assisted study.
+
+[Website](https://ielts.agriai.cloud) · [Getting started](#native-macos-application) · [MIT License](LICENSE)
+
+## Explore IELTS Master
+
+![IELTS Master learning dashboard — promotional artwork](Docs/images/02-dashboard-showcase.png)
+
+*Promotional artwork based on the application. The interface and scores shown are illustrative.*
+
+## Four skills, one workspace
+
+![Listening, Reading, Writing and Speaking](Docs/images/03-four-skills.png)
 
 ## Features
 
@@ -86,4 +100,6 @@ Some documents under `Docs/` are historical snapshots and may describe earlier c
 
 See [GITHUB_SETUP_AR.md](GITHUB_SETUP_AR.md) for Arabic upload instructions. Local credentials, account databases, build outputs and old archives are excluded from this prepared copy.
 
-No open-source license has been selected for this prepared copy.
+## License
+
+This project is licensed under the [MIT License](LICENSE). Copyright (c) 2026 IlyesB2003.
